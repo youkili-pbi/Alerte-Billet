@@ -1,8 +1,150 @@
 {
- "updated_at": "2026-12-01T10:54:04.574291+00:00",
+ "updated_at": "2026-12-02T08:59:28.322815+00:00",
  "currency": "EUR",
  "alert_price": 1000,
  "display_max_price": 1300,
  "total_combinations": 570,
- "deals": []
+ "deals": [
+  {
+   "key": "CDG-DEL|2027-01-21|OW",
+   "id": "CDG-DEL|2027-01-21|OW#0",
+   "origin": "CDG",
+   "destination": "DEL",
+   "trip": "one-way",
+   "depart": "2027-01-21",
+   "return": null,
+   "price": 1165.0,
+   "airlines": [
+    "EgyptAir"
+   ],
+   "segments": [
+    {
+     "from": "CDG",
+     "from_name": "Aéroport de Paris-Charles de Gaulle",
+     "to": "CAI",
+     "to_name": "Aéroport du Caire",
+     "dep": "2027-01-21T22:00",
+     "arr": "2027-01-22T03:30",
+     "duration": 270,
+     "plane": "Airbus A320neo"
+    },
+    {
+     "from": "CAI",
+     "from_name": "Aéroport du Caire",
+     "to": "DEL",
+     "to_name": "Aéroport international Indira Gandhi",
+     "dep": "2027-01-22T23:15",
+     "arr": "2027-01-23T09:05",
+     "duration": 380,
+     "plane": "Airbus A330"
+    }
+   ],
+   "layovers": [
+    {
+     "airport": "CAI",
+     "airport_name": "Aéroport du Caire",
+     "minutes": 1185
+    }
+   ],
+   "duration": 1835,
+   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjEoAWoFEgNDREdyBRIDREVMQgEBSAOYAQI=&hl=fr&curr=EUR",
+   "first_seen": "2026-12-02T08:59:28.322815+00:00",
+   "last_seen": "2026-12-02T08:59:28.322815+00:00",
+   "previous_price": null
+  },
+  {
+   "key": "CDG-BOM|2027-03-02|OW",
+   "id": "CDG-BOM|2027-03-02|OW#0",
+   "origin": "CDG",
+   "destination": "BOM",
+   "trip": "one-way",
+   "depart": "2027-03-02",
+   "return": null,
+   "price": 1212.0,
+   "airlines": [
+    "EgyptAir"
+   ],
+   "segments": [
+    {
+     "from": "CDG",
+     "from_name": "Aéroport de Paris-Charles de Gaulle",
+     "to": "CAI",
+     "to_name": "Aéroport du Caire",
+     "dep": "2027-03-02T22:00",
+     "arr": "2027-03-03T03:30",
+     "duration": 270,
+     "plane": "Airbus A320neo"
+    },
+    {
+     "from": "CAI",
+     "from_name": "Aéroport du Caire",
+     "to": "BOM",
+     "to_name": "Aéroport international Chhatrapati Shivaji",
+     "dep": "2027-03-03T16:45",
+     "arr": "2027-03-04T01:45",
+     "duration": 330,
+     "plane": "Airbus A330"
+    }
+   ],
+   "layovers": [
+    {
+     "airport": "CAI",
+     "airport_name": "Aéroport du Caire",
+     "minutes": 795
+    }
+   ],
+   "duration": 1395,
+   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMDIoAWoFEgNDREdyBRIDQk9NQgEBSAOYAQI=&hl=fr&curr=EUR",
+   "first_seen": "2026-12-02T08:59:28.322815+00:00",
+   "last_seen": "2026-12-02T08:59:28.322815+00:00",
+   "previous_price": null
+  },
+  {
+   "key": "CDG-BOM|2027-03-22|OW",
+   "id": "CDG-BOM|2027-03-22|OW#0",
+   "origin": "CDG",
+   "destination": "BOM",
+   "trip": "one-way",
+   "depart": "2027-03-22",
+   "return": null,
+   "price": 1212.0,
+   "airlines": [
+    "EgyptAir"
+   ],
+   "segments": [
+    {
+     "from": "CDG",
+     "from_name": "Aéroport de Paris-Charles de Gaulle",
+     "to": "CAI",
+     "to_name": "Aéroport du Caire",
+     "dep": "2027-03-22T22:00",
+     "arr": "2027-03-23T03:30",
+     "duration": 270,
+     "plane": "Airbus A320neo"
+    },
+    {
+     "from": "CAI",
+     "from_name": "Aéroport du Caire",
+     "to": "BOM",
+     "to_name": "Aéroport international Chhatrapati Shivaji",
+     "dep": "2027-03-23T16:45",
+     "arr": "2027-03-24T01:45",
+     "duration": 330,
+     "plane": "Airbus A330"
+    }
+   ],
+   "layovers": [
+    {
+     "airport": "CAI",
+     "airport_name": "Aéroport du Caire",
+     "minutes": 795
+    }
+   ],
+   "duration": 1395,
+   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjIoAWoFEgNDREdyBRIDQk9NQgEBSAOYAQI=&hl=fr&curr=EUR",
+   "first_seen": "2026-12-02T08:59:28.322815+00:00",
+   "last_seen": "2026-12-02T08:59:28.322815+00:00",
+   "previous_price": null
+  }
+ ]
 }

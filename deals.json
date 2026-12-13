@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-12T07:42:51.258889+00:00",
+ "updated_at": "2026-12-13T00:06:33.723836+00:00",
  "currency": "EUR",
  "alert_price": 1000,
  "display_max_price": 1300,
- "total_combinations": 532,
+ "total_combinations": 494,
  "deals": [
   {
    "key": "CDG-DEL|2027-01-21|OW",

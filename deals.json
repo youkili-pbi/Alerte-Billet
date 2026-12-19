@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:13:44.284526+00:00",
+ "updated_at": "2026-12-19T17:38:01.422152+00:00",
  "currency": "EUR",
  "alert_price": 1000,
  "display_max_price": 1300,
@@ -60,7 +60,7 @@
    "trip": "one-way",
    "depart": "2027-03-02",
    "return": null,
-   "price": 1099.0,
+   "price": 1095.0,
    "airlines": [
     "Etihad"
    ],
@@ -80,23 +80,70 @@
      "from_name": "Zayed International Airport",
      "to": "MLE",
      "to_name": "Aéroport international de Malé",
-     "dep": "2027-03-03T08:55",
-     "arr": "2027-03-03T14:15",
-     "duration": 260,
-     "plane": "Airbus A320"
+     "dep": "2027-03-03T08:35",
+     "arr": "2027-03-03T13:45",
+     "duration": 250,
+     "plane": "Airbus A321neo"
     }
    ],
    "layovers": [
     {
      "airport": "AUH",
      "airport_name": "Zayed International Airport",
-     "minutes": 800
+     "minutes": 780
     }
    ],
-   "duration": 1460,
+   "duration": 1430,
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMDIoAWoFEgNDREdyBRIDTUxFQgEBSAOYAQI=&hl=fr&curr=EUR",
    "first_seen": "2026-12-17T19:44:24.730296+00:00",
-   "last_seen": "2026-12-17T19:44:24.730296+00:00",
+   "last_seen": "2026-12-19T17:38:01.422152+00:00",
+   "previous_price": 1099.0
+  },
+  {
+   "key": "CDG-MLE|2027-06-10|OW",
+   "id": "CDG-MLE|2027-06-10|OW#0",
+   "origin": "CDG",
+   "destination": "MLE",
+   "trip": "one-way",
+   "depart": "2027-06-10",
+   "return": null,
+   "price": 1095.0,
+   "airlines": [
+    "Etihad"
+   ],
+   "segments": [
+    {
+     "from": "CDG",
+     "from_name": "Aéroport de Paris-Charles de Gaulle",
+     "to": "AUH",
+     "to_name": "Zayed International Airport",
+     "dep": "2027-06-10T10:40",
+     "arr": "2027-06-10T19:35",
+     "duration": 415,
+     "plane": "Airbus A380"
+    },
+    {
+     "from": "AUH",
+     "from_name": "Zayed International Airport",
+     "to": "MLE",
+     "to_name": "Aéroport international de Malé",
+     "dep": "2027-06-11T02:15",
+     "arr": "2027-06-11T07:35",
+     "duration": 260,
+     "plane": "Airbus A321"
+    }
+   ],
+   "layovers": [
+    {
+     "airport": "AUH",
+     "airport_name": "Zayed International Airport",
+     "minutes": 400
+    }
+   ],
+   "duration": 1075,
+   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMTAoAWoFEgNDREdyBRIDTUxFQgEBSAOYAQI=&hl=fr&curr=EUR",
+   "first_seen": "2026-12-19T17:38:01.422152+00:00",
+   "last_seen": "2026-12-19T17:38:01.422152+00:00",
    "previous_price": null
   },
   {

@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-30T21:20:48.817290+00:00",
+ "updated_at": "2026-12-31T02:39:55.306585+00:00",
  "currency": "EUR",
  "alert_price": 1000,
  "display_max_price": 1300,
- "total_combinations": 418,
+ "total_combinations": 380,
  "deals": [
   {
    "key": "CDG-MLE|2027-05-01|OW",
